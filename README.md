@@ -77,14 +77,22 @@ The finding section Answers business questions mention in **BRD** (Business Requ
 
 
 
-| ***What does this suggests*** |
-
-| - High Value customers score high on all three measures, As it  should look like. Revenue is also desnse within the segment:
-- the top 15.6% of customers account for about 73% of customer revenue and the five largest for about 23%.
-- The largest, customer 17244, is worth £1.26M alone and buys far more often than anyone else, which suggests wholesale or supplier. 
-- Losing one of these accounts would be felt immediately, so they should have named contacts.
-- At Risk customers still score high on frequency and monetary value but low on recency.They used to be good customers and have started to slip.|
-
+<table>
+  <tr>
+    <th colspan="2" align="left">What does the data suggest?</th>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <ul>
+        <li>High Value customers score well in Recency, Frequency, and Monetary value. This is what we expect from this group.</li>
+        <li>The High Value segment includes 15.6% of customers and brings in about 73% of customer revenue. The five largest customers account for about 23%.</li>
+        <li>Customer 17244 generated £1.26 million and buys much more often than other customers. This may be a wholesale or supplier account.</li>
+        <li>Losing one of these customers could have a major effect on revenue. Give each one a named contact.</li>
+        <li>At Risk customers have high Frequency and Monetary scores but low Recency scores. They were valuable customers, but have started buying less recently.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 
 
