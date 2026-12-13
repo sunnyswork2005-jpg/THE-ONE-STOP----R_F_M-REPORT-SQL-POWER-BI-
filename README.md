@@ -35,3 +35,16 @@ Between 2023 and 2025 the business earned £13.79M of net revenue from 5,200 ide
 | Total revenue | $13.79 million |
 | Average customer value | $2,652 |
 | Churn rate | 8.4% |
+
+
+
+2. Background and objectives
+The One Stop is a UK-based online retailer of home decor, kitchenware and gifts.
+Management asked for a customer segmentation based on Recency, Frequency and
+Monetary value (RFM) and a Power BI dashboard to guide retention and marketing. The
+BRD sets five questions:
+1. Who are the most valuable customers?
+2. Which customers are at risk of churning?
+3. How is customer value trending over time?
+4. How do markets differ in value and churn?
+5. What action should each segment receive?
