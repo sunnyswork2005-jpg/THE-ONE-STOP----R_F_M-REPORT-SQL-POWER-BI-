@@ -12,7 +12,6 @@
 
 
 
-<br>
 ## Executive Summary
 
 This report answers the five business questions in the BRD, using the Customer Overview and RFM Analysis dashboard.
