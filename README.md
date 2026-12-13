@@ -1,4 +1,4 @@
-The One Stop: Customer Analytics & RFM Report
+*** The One Stop: Customer Analytics & RFM Report ***
 Business analyst report · Prepared by Sunny Singh · December 2026 · Version 1.0 draft · Internal use only
 1. Executive summary
 This report answers the five business questions in the BRD, using the Customer Overview and RFM Analysis dashboard. Between 2023 and 2025 the business earned £13.79M of net revenue from 5,200 identified customers. Revenue is growing, but it depends heavily on a small group of customers, and half of the customer base has gone quiet.
