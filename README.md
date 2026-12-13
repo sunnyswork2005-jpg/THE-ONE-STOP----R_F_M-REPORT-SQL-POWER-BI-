@@ -78,12 +78,12 @@ The finding section Answers business questions mention in **BRD** (Business Requ
 
 
 | ***What does this suggests*** |
-|---|
-| -High Value customers score high on all three measures, which is whatthe segment should look like. Revenue is also concentrated within the segment:
--the top 10% of customers account for about 73% of customer revenue and the five largest for about 23%.
--The largest, customer 17244, is worth £1.26M alone and buys far more oftenthan anyone else, which suggests a trade or wholesale account. 
+
+| - High Value customers score high on all three measures, which is whatthe segment should look like. Revenue is also concentrated within the segment:
+- the top 10% of customers account for about 73% of customer revenue and the five largest for about 23%.
+- The largest, customer 17244, is worth £1.26M alone and buys far more oftenthan anyone else, which suggests a trade or wholesale account. 
 - Losing one of these accounts would be felt immediately, so they should have named contacts.
--At Risk customers still score high on frequency and monetary value but low on recency.They used to be good customers and have started to slip.|
+- At Risk customers still score high on frequency and monetary value but low on recency.They used to be good customers and have started to slip.|
 
 
 
