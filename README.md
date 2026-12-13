@@ -49,3 +49,24 @@ BRD sets five questions:
 3. How is customer value trending over time?
 4. How do markets differ in value and churn?
 5. What action should each segment receive?
+
+---
+3. Data and method
+---
+Revenue of £0.56M (4.1%) comes from 19,952 rows with no Customer ID. It counts
+towards total revenue and appears as (Blank) on the dashboard, but it belongs to no
+segment.
+Item Detail
+Source 500,000 raw transaction rows in three yearly
+tables, 493,000 after removing duplicates
+Customer scoring Recency, Frequency and Monetary value each
+scored 1 to 10 per customer, then combined into six
+segments
+Churn A customer is flagged as churned after 90 days
+without a purchase
+Total Revenue Sum of revenue, net of cancellations
+Total Customers Distinct customers with a Customer ID
+Average customer value Total Revenue divided by Total Customers
+Dashboard pages Overview (Revenue and Customers views) and
+RFM (Segment and Country views)
+
