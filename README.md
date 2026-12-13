@@ -69,6 +69,8 @@ without a purchase |
 | Total Revenue | Sum of revenue, net of cancellations |
 | Total Customers | Distinct customers with a Customer ID|
 | Average customer | value Total Revenue divided by Total Customers |
+
+
 Dashboard pages Overview (Revenue and Customers views) and
 RFM (Segment and Country views)
 
