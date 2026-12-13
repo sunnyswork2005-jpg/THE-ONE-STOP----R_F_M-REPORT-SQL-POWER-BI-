@@ -27,3 +27,11 @@ Between 2023 and 2025 the business earned £13.79M of net revenue from 5,200 ide
 • Trends. Revenue grew 13.9% in 2024 and 16.2% in 2025, driven by more customers rather than higher spend per customer, with a peak every October and November.
 
 • Markets. The UK provides 89% of revenue. EIRE has the highest value per customer and low churn; France has the highest churn among the larger export markets.
+
+
+| Metric | Value |
+|---|---:|
+| Total customers | 5,200 |
+| Total revenue | $13.79 million |
+| Average customer value | $2,652 |
+| Churn rate | 8.4% |
