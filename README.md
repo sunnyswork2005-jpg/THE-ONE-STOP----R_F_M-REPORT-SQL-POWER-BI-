@@ -80,7 +80,7 @@ RFM (Segment and Country views)
 ***3. Findings***
 ---
 
-The finding section Answers business questions mention in *BRD* (Business Requirements Document).
+The finding section Answers business questions mention in **BRD** (Business Requirements Document).
 
 
 
