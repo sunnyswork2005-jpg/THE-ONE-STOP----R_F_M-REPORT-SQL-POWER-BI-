@@ -79,7 +79,7 @@ The finding section Answers business questions mention in **BRD** (Business Requ
 
 <table>
   <tr>
-    <th colspan="2" align="left">What does the data suggest?</th>
+    <th colspan="2" align="Center">What does the data suggest?</th>
   </tr>
   <tr>
     <td colspan="2">
