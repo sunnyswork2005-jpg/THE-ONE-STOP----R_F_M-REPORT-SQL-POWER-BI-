@@ -15,11 +15,14 @@
 
 ## Executive Summary
 
-From 2023 to 2025, the business earned **£13.79 million** from **5,200 customers**. Revenue grew, but most came from a small group. Nearly half of customers were in the Inactive segment, but **439 (8.4%)** were marked as churned.
+This report answers the five business questions in the BRD, using the Customer Overview and RFM Analysis dashboard.
 
-- **High Value:** 812 customers (16%) brought in £9.71 million, about 70% of revenue.
-- **At Risk:** 470 customers brought in £0.61 million and may still be won back.
-- **Growth:** Revenue rose 13.9% in 2024 and 16.2% in 2025, mainly because more customers bought. October and November were the strongest months; February was the weakest.
-- **Markets:** The UK brought in 89% of revenue. EIRE had the highest value per customer and low churn. France had the highest churn among the larger export markets.
+Between 2023 and 2025 the business earned £13.79M of net revenue from 5,200 identified customers. Revenue is growing, but it depends heavily on a small group of customers, and half of the customer base has gone inactive
 
-**Note:** The data is synthetic. It shows the analysis method, not actual business results.
+• Most valuable customers. 812 High Value customers (16%) generate £9.71M, about 70% of revenue.
+
+• Churn risk. 439 customers (8.4%) are flagged as churned, all in the Inactive segment. A further 470 At Risk customers (£0.61M) are still buying and can be saved.
+
+• Trends. Revenue grew 13.9% in 2024 and 16.2% in 2025, driven by more customers rather than higher spend per customer, with a peak every October and November.
+
+• Markets. The UK provides 89% of revenue. EIRE has the highest value per customer and low churn; France has the highest churn among the larger export markets.
