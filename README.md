@@ -130,6 +130,17 @@ A further 2,145 Inactive customers have not yet churned. They purchased within t
 | Inactive | 2,584 | 439 | 61 |
 
 
+### What this means
+
+All 439 customers flagged as churned are in the Inactive segment. Their past revenue totals about £0.19M, so the revenue associated with customers already lost is modest.
+
+The bigger opportunity is the At Risk segment. It includes 470 customers who have generated £0.61M in past revenue. They last purchased 28–44 days ago and have not yet reached the 90-day churn threshold.
+
+Another 2,145 Inactive customers have not yet been flagged as churned. They purchased within the last 90 days and may still be re-engaged.
+
+**Reading the monthly churn trend:** The lower rate in the final months may be due to the 90-day churn rule. Recent customers may not have had enough time to reach the threshold, so the drop does not necessarily mean churn has improved.
+
+
 
 
 
