@@ -94,7 +94,18 @@ The finding section Answers business questions mention in **BRD** (Business Requ
   </tr>
 </table>
 
+### Average RFM Scores by Customer Segment
 
+| Customer Segment | Avg. Recency Score | Avg. Frequency Score | Avg. Monetary Score |
+|---|---:|---:|---:|
+| High Value | 9.13 | 9.37 | 9.34 |
+| Loyal | 7.42 | 7.54 | 7.22 |
+| At Risk | 4.55 | 7.36 | 7.03 |
+| Need Attention | 6.48 | 4.59 | 4.52 |
+| New | 8.85 | 4.46 | 4.28 |
+| Inactive | 3.52 | 3.32 | 3.53 |
+
+*Note: These are average RFM scores on a scale of 1 to 10.*
 
 
 
