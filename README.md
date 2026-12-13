@@ -55,19 +55,14 @@ Revenue of $0.56M (4.1%) comes from 19,952 rows with no Customer ID. It counts
 towards total revenue and appears as (Blank) on the dashboard, but it belongs to no
 segment.
 
-| Item | Detail |
-|---|---:|
-| Source | 500,000 raw transaction rows in three yearly |
- Table  493,000 after removing duplicates |
-| Customer scoring | Recency, Frequency and Monetary value each
-scored 1 to 10 per customer, ||then combined into six
-segments |
-| Churn | A customer is flagged as churned after 90 days
-without a purchase |
-| Total Revenue | Sum of revenue, net of cancellations |
-| Total Customers | Distinct customers with a Customer ID|
-| Average customer | value Total Revenue divided by Total Customers |
-
+| Item | Details |
+|---|---|
+| Source data | 500,000 transaction rows from three yearly tables. After removing duplicates, 493,000 rows remained. |
+| Customer scoring | Each customer receives a score from 1 to 10 for Recency, Frequency, and Monetary value. These scores are used to place customers into six segments. |
+| Churn | A customer is marked as churned after 90 days without a purchase. |
+| Total revenue | Sum of revenue after cancellations are removed. |
+| Total customers | Number of unique customers with a Customer ID. |
+| Average customer value | Total revenue divided by the total number of customers. |
 
 Dashboard pages Overview (Revenue and Customers views) and
 RFM (Segment and Country views)
