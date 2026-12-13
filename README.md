@@ -60,7 +60,7 @@ segment.
 | Source | 500,000 raw transaction rows in three yearly |
  Table  493,000 after removing duplicates |
 | Customer scoring | Recency, Frequency and Monetary value each
-scored 1 to 10 per customer, then combined into six
+scored 1 to 10 per customer, ||then combined into six
 segments |
 | Churn | A customer is flagged as churned after 90 days
 without a purchase |
