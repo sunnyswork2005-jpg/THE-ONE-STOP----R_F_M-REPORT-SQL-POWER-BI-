@@ -51,7 +51,7 @@ BRD sets five questions:
 5. What action should each segment receive?
 
 ---
-3. Data and method
+3. ***Data and method***
 ---
 Revenue of £0.56M (4.1%) comes from 19,952 rows with no Customer ID. It counts
 towards total revenue and appears as (Blank) on the dashboard, but it belongs to no
