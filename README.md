@@ -106,7 +106,28 @@ The finding section Answers business questions mention in **BRD** (Business Requ
   </tr>
 </table>
 
+## Q2. Which customers are at risk of churning?
 
+The RFM page also tracks churn over time.
+
+### What this means
+
+All 439 churned customers are in the Inactive segment. Their past revenue was about £0.19M, so the immediate revenue exposure is modest.
+
+The larger opportunity is the At Risk segment: 470 customers with about £0.61M in past revenue. Their last purchase was 28 to 44 days ago on average, and they have not yet churned.
+
+A further 2,145 Inactive customers have not yet churned. They purchased within the last 90 days and may still be reached.
+
+**Note:** The monthly churn rate falls in the final months because customers already flagged as churned cannot make another purchase. This does not necessarily mean churn is improving.
+
+| Segment | Customers | Churned Customers | Avg. Days Since Last Purchase |
+|---|---:|---:|---:|
+| High Value | 812 | 0 | 5 |
+| Loyal | 960 | 0 | 14 |
+| At Risk | 470 | 0 | 36 |
+| Need Attention | 189 | 0 | 20 |
+| New | 177 | 0 | 6 |
+| Inactive | 2,584 | 439 | 61 |
 
 
 
