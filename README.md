@@ -10,6 +10,9 @@
 
 
 
+
+
+
 ## Executive Summary
 
 From 2023 to 2025, the business earned **£13.79 million** from **5,200 customers**. Revenue grew, but most came from a small group. Nearly half of customers were in the Inactive segment, but **439 (8.4%)** were marked as churned.
