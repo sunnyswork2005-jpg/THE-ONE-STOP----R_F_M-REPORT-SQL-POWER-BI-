@@ -58,6 +58,7 @@ towards total revenue and appears as (Blank) on the dashboard, but it belongs to
 segment.
 
 | Item | Detail |
+|---|---:|
 | Source | 500,000 raw transaction rows in three yearly |
  Table  493,000 after removing duplicates |
 | Customer scoring | Recency, Frequency and Monetary value each
